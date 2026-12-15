@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: executorlib
-  version: 1.11.1
+  version: "1.11.2"
   python_min: "3.12"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/executorlib-${{ version }}.tar.gz
-  sha256: f8b264554a6e90f073d7aa4dea8190602a541e40100d39ea638a12bdf49cf05e
+  sha256: 171a121a7117b06e0f538a90bdc0879b94bde3abf740d1547a77f28eab57adee
 
 build:
   number: 0
